@@ -1,0 +1,11 @@
+{
+  "name": "tt",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.18.3",
+  "scripts": {
+    "build": "echo \"No build step yet\"",
+    "dev": "echo \"Add your dev server here\"",
+    "test": "echo \"No tests yet\""
+  }
+}
